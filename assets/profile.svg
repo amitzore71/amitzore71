@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="248" viewBox="0 0 1120 248" role="img" aria-labelledby="title desc">
+  <title id="title">Amit Zore — Data Engineer</title>
+  <desc id="desc">Three connected layers of a data platform, with data flowing in from both sides.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".3">
+      <stop stop-color="#0b1220"/><stop offset="1" stop-color="#101e38"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#157aa3" stop-opacity=".46"/><stop offset="1" stop-color="#19375c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#367ee4"/><stop offset=".48" stop-color="#89efff"/><stop offset="1" stop-color="#43cabf"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1=".7" x2="1" y2="0">
+      <stop stop-color="#246cdd"/><stop offset=".5" stop-color="#178fbc"/><stop offset="1" stop-color="#68f4cf"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.15" fill="#8bb6d1" opacity=".28"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="248" rx="18"/></clipPath>
+    <g id="layer" stroke-linejoin="round">
+      <path d="M-101 0 0-49 101 0v10L0 59l-101-49Z" fill="#103968" stroke="url(#edge)" stroke-width="1.8"/>
+      <path d="M0 49v10l101-49V0Z" fill="#24b5bf" fill-opacity=".36"/>
+      <path d="M-101 0 0-49 101 0 0 49Z" fill="url(#glass)" fill-opacity=".9" stroke="url(#edge)" stroke-width="2.3"/>
+      <path d="M-50.5-24.5 50.5 24.5M50.5-24.5-50.5 24.5M0 49v10" fill="none" stroke="#afffff" stroke-opacity=".65" stroke-width="1.4"/>
+    </g>
+    <g id="point"><circle r="9" fill="#6ee7e2" opacity=".12"/><circle r="4" fill="#8fffee"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="248" fill="url(#ink)"/>
+    <ellipse cx="856" cy="122" rx="398" ry="280" fill="url(#halo)"/>
+    <rect x="540" width="580" height="248" fill="url(#grid)"/>
+    <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="53" y="124" font-size="86" letter-spacing="-3.5" font-weight="700" fill="#f5f9ff">Amit Zore</text>
+      <text x="58" y="184" font-size="39" letter-spacing=".3" font-weight="500" fill="#81e7db">Data Engineer</text>
+    </g>
+    <g transform="translate(860 119)">
+      <g stroke="url(#edge)" stroke-width="1.8" fill="none" opacity=".75">
+        <path d="M-288-84h92l81 40h44M-245 0h184M-279 83h99l79-39h35"/>
+        <path d="M57-44h71l85-42h66M62 0h232M75 44h42l98 48h50"/>
+      </g>
+      <use xlink:href="#point" x="-288" y="-84"/><use xlink:href="#point" x="-245"/><use xlink:href="#point" x="-279" y="83"/>
+      <use xlink:href="#point" x="-156" y="-64"/><use xlink:href="#point" x="-180" y="83"/>
+      <use xlink:href="#point" x="172" y="-66"/><use xlink:href="#point" x="214"/><use xlink:href="#point" x="117" y="44"/>
+      <use xlink:href="#layer" y="44" opacity=".72"/>
+      <use xlink:href="#layer" opacity=".85"/>
+      <use xlink:href="#layer" y="-44"/>
+      <path d="M-25-44 0-56 25-44 0-32Z" fill="#d4fff8"/>
+    </g>
+  </g>
+</svg>

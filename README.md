@@ -1,25 +1,21 @@
-# Amit Zore
+<img src="./assets/profile.svg" width="100%" alt="Amit Zore — Data Engineer">
 
-**Data Engineer | Cloud Data Platforms | Applied AI**
+I'm a data engineer in Mumbai. I've spent **5+ years** building data pipelines and analytics tools across Google Cloud, AWS, and Databricks.
 
-I design and deliver data platforms that support reliable, scalable analytics and operational workloads. My experience spans **5+ years** across **Google Cloud, AWS, and Databricks**, with an emphasis on architecture, data quality, performance, and cost efficiency.
+Across **4+ state-level education projects**, I've handled data migrations, built backend APIs, and designed dashboards. I use SQL to track where learners drop off and how assessment scores change over time.
 
-My work covers the full data lifecycle: ingestion, orchestration, transformation, modeling, and serving. More recently, I have focused on integrating generative AI with enterprise data through **semantic search, retrieval-augmented generation (RAG), and natural-language-to-SQL systems**.
+[LinkedIn](https://linkedin.com/in/amitzore/) &nbsp; · &nbsp; [All repositories](https://github.com/amitzore71?tab=repositories)
 
-I approach engineering with a focus on measurable results, including lower infrastructure costs, reduced processing latency, and AI-driven workflows that have cut manual effort by more than **50%**.
+## Selected projects
 
-## Areas of Expertise
+**[BigQuery MCP server](https://github.com/amitzore71/bigquery-mcp-server)** &nbsp; · &nbsp; Python, FastAPI  
+Ask a question in plain English. Gemini checks the schema, writes SQL, and runs it in BigQuery.
 
-- **Data platforms:** Batch and distributed processing, ETL/ELT architecture, data modeling, and lakehouse design.
-- **Cloud engineering:** GCP, AWS, BigQuery, Databricks, infrastructure automation, and workflow orchestration.
-- **Applied AI:** Vertex AI, Gemini, RAG, semantic retrieval, and natural-language analytics.
-- **Engineering priorities:** Reliability, observability, data correctness, performance, and cost optimization.
+**[PostgreSQL to BigQuery](https://github.com/amitzore71/CDC-ELT-Pipeline-with-Quality)** &nbsp; · &nbsp; Airflow, dbt  
+Syncs changes every five minutes. Great Expectations blocks batches that fail quality checks.
 
-## Technologies
+**[Clickstream analytics](https://github.com/amitzore71/databricks-real-time-clickstream)** &nbsp; · &nbsp; Databricks, PySpark  
+Groups events into sessions and flags unusual changes in conversion by channel and device.
 
-**Languages:** Python, SQL, Go, PySpark  
-**Platforms:** Google Cloud, AWS, BigQuery, Databricks, Delta Lake  
-**Engineering:** Airflow, dbt, Terraform, Docker, FastAPI  
-**AI:** Vertex AI, Gemini, RAG, MCP
-
-[LinkedIn](https://linkedin.com/in/amitzore) · [Repositories](https://github.com/amitzore71?tab=repositories)
+**[Concurrent log parser](https://github.com/amitzore71/go-concurrent-log-parser)** &nbsp; · &nbsp; Go  
+I built this to parse log files over **15 GB** on one machine. It reads one line at a time and counts errors in parallel.
