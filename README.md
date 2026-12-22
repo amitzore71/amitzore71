@@ -1,8 +1,9 @@
-<img width="100%" src="./assets/profile.svg" alt="Amit Zore — Data Engineer in Mumbai, India">
+<img width="100%" src="./assets/profile.svg" alt="Amit Zore — Data &amp; AI Engineer in Mumbai, India">
 
-I build data pipelines, APIs, and dashboards. Over **5+ years**, I've delivered **4+ state-level education projects** and built tools that help teams track where learners drop off and how their scores change.
+I build data pipelines and AI tools that let people ask questions in plain English. In **5+ years**, I've delivered **4+ state-level education projects**, from backend APIs to dashboards that track learner progress.
 
-`Python` `SQL` `Go` `BigQuery` `Databricks` `Airflow` `dbt` `Google Cloud` `AWS`
+**Data Engineering** &nbsp; `SQL` `BigQuery` `Databricks` `Airflow` `dbt`<br>
+**AI Engineering** &nbsp; `Python` `Gemini` `Vertex AI` `RAG` `MCP`
 
 ### Selected work
 
