@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<title>Parallel log processing</title>
+<defs>
+  <linearGradient id="a" x2="0.35" y2="1"><stop stop-color="#fff3bd"/><stop offset="1" stop-color="#ffbd68"/></linearGradient>
+  <linearGradient id="b" x2="0.8" y2="1"><stop stop-color="#ffbd68"/><stop offset="1" stop-color="#fb6747"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="63" height="63" rx="15" fill="#0b1830" stroke="#26395a"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <g fill="none" stroke-width="4">
+    <path d="M11 32H18C28 32 24 15 34 15H44M18 32C28 32 24 49 34 49H44" stroke="url(#b)"/>
+    <path d="M11 32H46" stroke="#ffbf66"/>
+  </g>
+  <g fill="url(#a)"><rect x="41" y="9" width="13" height="12" rx="3"/><rect x="41" y="26" width="13" height="12" rx="3"/><rect x="41" y="43" width="13" height="12" rx="3"/></g>
+</g>
+</svg>
